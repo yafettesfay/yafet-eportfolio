@@ -1,0 +1,14 @@
+Name: Yafet Tesfay
+Program: Data Science (2nd year)
+Location: Calgary, Alberta
+
+Summary:
+Second-year Data Science student with experience in data acquisition projects,
+including web scraping, working with APIs, and building simple ETL workflows.
+
+Skills:
+- Python (pandas, requests)
+- Data acquisition from websites and APIs
+- Data cleaning and preparation
+- Basic SQL
+- Basic HTML and CSS
